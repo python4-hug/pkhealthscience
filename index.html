@@ -1,2 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PKHealthScience — Learn, understand, explore and advance in health science.">
+  <meta name="theme-color" content="#073b68">
+  <title>PKHealthScience | Health Science Education</title>
 
-404 page not found
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="index.html" aria-label="PKHealthScience home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-cross">+</span>
+          <span class="brand-book"></span>
+        </span>
+        <span class="brand-text">
+          <strong>PK<span>HealthScience</span></strong>
+          <small>Learn. Understand. Explore. Advance.</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="pages/courses.html">Courses</a>
+        <a class="nav-link" href="#topics">Topics</a>
+        <a class="nav-link" href="#journey">Study Materials</a>
+        <a class="nav-link" href="pages/about.html">About</a>
+        <a class="nav-link" href="pages/contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="login-link" href="pages/login.html">Login</a>
+        <a class="signup-btn" href="pages/signup.html">Sign Up</a>
+        <button class="menu-toggle" id="menu-toggle" type="button"
+                aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" data-menu-link><span>⌂</span> Home</a>
+        <a href="pages/courses.html" data-menu-link><span>▣</span> Courses</a>
+        <a href="#topics" data-menu-link><span>⌬</span> Health Science Topics</a>
+        <a href="#journey" data-menu-link><span>▤</span> Study Materials</a>
+        <a href="#featured" data-menu-link><span>✓</span> Quizzes</a>
+        <a href="pages/login.html" data-menu-link><span>◉</span> Login</a>
+        <a href="pages/signup.html" data-menu-link><span>＋</span> Sign Up</a>
+        <a href="pages/contact.html" data-menu-link><span>✆</span> Contact</a>
+        <a href="pages/about.html" data-menu-link><span>ⓘ</span> About</a>
+      </nav>
+    </div>
+    <div class="menu-backdrop" id="menu-backdrop"></div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> HEALTH SCIENCE EDUCATION</span>
+          <h1>Welcome to <span>PKHealthScience</span></h1>
+          <h2>Learn. Understand. Explore. Advance in Health Science.</h2>
+          <p>
+            Build your health-science knowledge with clear explanations,
+            organized learning resources, and engaging educational content
+            designed for students and curious learners.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#topics">Explore Health Science <span>→</span></a>
+            <a class="btn btn-outline" href="#journey"><span>▣</span> Start Learning</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ Student-friendly</span>
+            <span>✓ Organized topics</span>
+            <span>✓ Learn at your pace</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">Scroll to explore <span>↓</span></div>
+    </section>
+
+    <section class="section topics-section" id="topics">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">POPULAR TOPICS</span>
+            <h2>Explore Health Science</h2>
+            <p>Discover key areas of health science and build your knowledge with simple, clear and easy-to-understand resources.</p>
+          </div>
+          <div class="heading-note">Better knowledge<br><em>for a healthier tomorrow.</em></div>
+        </div>
+
+        <div class="topic-grid">
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-blue">♙</div>
+            <h3>Anatomy</h3>
+            <p>Explore the structure of the human body and its systems.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-green">♥</div>
+            <h3>Physiology</h3>
+            <p>Understand how body systems function and work together.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-purple">◒</div>
+            <h3>Pharmacology</h3>
+            <p>Learn about medicines, their effects, and basic principles of use.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-red">◉</div>
+            <h3>Pathology</h3>
+            <p>Study diseases, their causes, and their effects on the body.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-cyan">●</div>
+            <h3>Microbiology</h3>
+            <p>Explore microorganisms and their relationship with health.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-orange">⚗</div>
+            <h3>Biochemistry</h3>
+            <p>Learn about chemical processes and molecules in living organisms.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-blue">♟</div>
+            <h3>Public Health</h3>
+            <p>Understand community health, prevention, and population wellbeing.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+          <article class="topic-card reveal">
+            <div class="topic-icon icon-purple">♙</div>
+            <h3>Nursing Science</h3>
+            <p>Build foundational knowledge around quality patient care and support.</p>
+            <a href="#featured">Learn More <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <div>
+            <span class="section-kicker">HOW IT WORKS</span>
+            <h2>Your Learning Journey</h2>
+            <p>A simple and effective way to build your health-science knowledge.</p>
+          </div>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <span class="step-number">1</span>
+            <div class="journey-icon">▣</div>
+            <h3>Choose a Topic</h3>
+            <p>Pick a subject that interests you or is part of your course.</p>
+          </article>
+          <div class="journey-arrow" aria-hidden="true">→</div>
+          <article class="journey-card reveal">
+            <span class="step-number">2</span>
+            <div class="journey-icon">▤</div>
+            <h3>Study the Materials</h3>
+            <p>Access well-structured notes, articles, and learning resources.</p>
+          </article>
+          <div class="journey-arrow" aria-hidden="true">→</div>
+          <article class="journey-card reveal">
+            <span class="step-number">3</span>
+            <div class="journey-icon">✓</div>
+            <h3>Test Your Knowledge</h3>
+            <p>Take quizzes and practice what you've learned.</p>
+          </article>
+          <div class="journey-arrow" aria-hidden="true">→</div>
+          <article class="journey-card reveal">
+            <span class="step-number">4</span>
+            <div class="journey-icon">↗</div>
+            <h3>Improve Your Understanding</h3>
+            <p>Track your progress and keep learning at your own pace.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="container">
+        <div class="section-heading featured-heading reveal">
+          <div>
+            <span class="section-kicker">FEATURED CONTENT</span>
+            <h2>Featured Health Science Topics</h2>
+            <p>Explore popular topics and start your learning journey today.</p>
+          </div>
+          <a class="outline-small" href="pages/courses.html">View All Topics <span>→</span></a>
+        </div>
+
+        <div class="featured-grid">
+          <article class="featured-card reveal">
+            <div class="featured-image anatomy-bg" role="img" aria-label="Human anatomy illustration"></div>
+            <div class="featured-body">
+              <h3>Human Anatomy</h3>
+              <p>Learn about the structure of the human body.</p>
+              <a href="pages/courses.html">Learn More <span>→</span></a>
+            </div>
+          </article>
+          <article class="featured-card reveal">
+            <div class="featured-image physiology-bg" role="img" aria-label="Human physiology illustration"></div>
+            <div class="featured-body">
+              <h3>Human Physiology</h3>
+              <p>Understand how body systems function.</p>
+              <a href="pages/courses.html">Learn More <span>→</span></a>
+            </div>
+          </article>
+          <article class="featured-card reveal">
+            <div class="featured-image micro-bg" role="img" aria-label="Microbiology illustration"></div>
+            <div class="featured-body">
+              <h3>Microbiology</h3>
+              <p>Explore microorganisms and their relationship with health.</p>
+              <a href="pages/courses.html">Learn More <span>→</span></a>
+            </div>
+          </article>
+          <article class="featured-card reveal">
+            <div class="featured-image pharma-bg" role="img" aria-label="Pharmacology illustration"></div>
+            <div class="featured-body">
+              <h3>Pharmacology</h3>
+              <p>Learn the basic principles of medicines and their effects.</p>
+              <a href="pages/courses.html">Learn More <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="disclaimer-section">
+      <div class="container">
+        <div class="disclaimer reveal">
+          <div class="disclaimer-icon" aria-hidden="true">i</div>
+          <div>
+            <h2>Educational Disclaimer</h2>
+            <p>
+              PKHealthScience provides educational information for learning purposes.
+              The information on this website is not a substitute for professional medical
+              advice, diagnosis, or treatment. Always consult a qualified healthcare
+              professional for personal medical concerns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand footer-brand-link" href="index.html" aria-label="PKHealthScience home">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-cross">+</span>
+              <span class="brand-book"></span>
+            </span>
+            <span class="brand-text">
+              <strong>PK<span>HealthScience</span></strong>
+              <small>Health Science Education for Everyone.</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="pages/courses.html">Courses</a>
+          <a href="#topics">Topics</a>
+          <a href="#journey">Study Materials</a>
+          <a href="pages/about.html">About</a>
+          <a href="pages/contact.html">Contact</a>
+          <a href="pages/login.html">Login</a>
+          <a href="pages/signup.html">Sign Up</a>
+        </div>
+
+        <div class="socials" aria-label="Social media links">
+          <span>Follow Us</span>
+          <div>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> PKHealthScience. All rights reserved.</p>
+        <p><span class="pulse">♡</span> Learn. Understand. Explore. Advance in Health Science.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
